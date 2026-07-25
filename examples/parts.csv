@@ -1,0 +1,7 @@
+ipn,name,description,category
+CBL-RES-FIBRE,Fibre-reinforced resin cable,Shielded signal cable lab reel,Cables
+CON-SMA-50,SMA connector 50 ohm,Straight jack panel mount,Connectors
+RES-10K-0603,Resistor 10k 0603,1% metal film,Passives
+CAP-100N-X7R,Capacitor 100nF X7R,50V 0805,Passives
+CBL-RES-FIBRE,Fibre-reinforced resin cable,Updated description after re-spooling,Cables
+,Missing IPN part,this row should be rejected,Misc
